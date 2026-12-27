@@ -1,6 +1,7 @@
 # Space Invaders
 
 A classic, colorized Space Invaders arcade game ("the 1980s cabinet" feel) written in pure JavaFX. The sprites are recreated from the original 1978 pixel layouts and drawn as JavaFX graphics nodes - no image files.
+This is mostly written by glm-5.3-flash:cloud on Ollama using OpenCode.
 
 ## Features
 
